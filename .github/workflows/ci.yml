@@ -1,0 +1,13 @@
+name: CI
+# Intentionally pinned to an older major so Dependabot proposes a workflow-file update (shows its workflows write access).
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v3
+      - run: echo ok
