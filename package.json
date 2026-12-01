@@ -1,0 +1,9 @@
+{
+  "name": "dep-lab-victim",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dependabot research lab (canary only)",
+  "dependencies": {
+    "is-number": "6.0.0"
+  }
+}
