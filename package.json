@@ -4,6 +4,6 @@
   "private": true,
   "description": "Dependabot research lab (canary only)",
   "dependencies": {
-    "is-number": "6.0.0"
+    "is-number": "7.0.0"
   }
 }
